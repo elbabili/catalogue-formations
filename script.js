@@ -41,6 +41,26 @@ function renderFormations(filteredFormations) {
                 <h4>📋 Prérequis</h4>
                 <p>${formation.prerequis}</p>
             </div>
+
+            ${formation.programme ? `
+            <details class="formation-section formation-programme">
+                <summary>📅 Programme détaillé</summary>
+                <ul>${formation.programme.map(j => `<li>${j}</li>`).join('')}</ul>
+            </details>` : ''}
+
+            ${formation.realisations ? `
+            <div class="formation-section">
+                <h4>🛠️ Réalisations</h4>
+                <p>${formation.realisations}</p>
+            </div>` : ''}
+
+            ${formation.evaluation ? `
+            <div class="formation-section">
+                <h4>✅ Évaluation</h4>
+                <p>${formation.evaluation}</p>
+            </div>` : ''}
+
+            <p class="formation-tarif">💶 Tarif sur devis, selon le nombre de participants</p>
         `;
         grid.appendChild(card);
     });

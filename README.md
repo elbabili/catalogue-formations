@@ -1,4 +1,4 @@
-# 📚 IAK Formations
+# 📚 I.A.K Formations
 
 Site web présentant mon catalogue de formations professionnelles en développement Java, Spring, Angular, DevOps et IA.
 

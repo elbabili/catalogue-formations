@@ -4,179 +4,375 @@
         "duration": "5 jours",
         "level": "Débutant",
         "category": "java",
-        "public": "Développeurs débutants, reconversions professionnelles vers le développement, toute personne souhaitant apprendre Java",
+        "public": "Développeurs débutants, personnes en reconversion vers le développement, toute personne souhaitant apprendre Java",
         "prerequis": "Aucun prérequis technique. Logique de base et motivation.",
-        "objectifs": "Connaître la syntaxe Java et les concepts de base. Utiliser un IDE. Créer des programmes simples. Comprendre les types de données et structures de contrôle."
+        "objectifs": "Connaître la syntaxe Java (version de référence : Java 25 LTS) et les concepts de base. Utiliser un IDE et le débogueur. Écrire des programmes simples. Comprendre les types de données, les structures de contrôle, les tableaux et les méthodes.",
+        "programme": [
+            "J1 : environnement (JDK 25, IDE), premier programme avec le main simplifié, variables et types",
+            "J2 : opérateurs, conditions, boucles, entrées et sorties console",
+            "J3 : tableaux, chaînes de caractères, méthodes et portée des variables",
+            "J4 : débogage, bonnes pratiques de nommage et de découpage du code",
+            "J5 : finalisation et présentation de la réalisation"
+        ],
+        "realisations": "Du J3 au J5 : un mini-jeu ou une application console (gestion de notes, quiz, calculatrice avancée) construite par étapes.",
+        "evaluation": "Évaluation formative : exercices corrigés chaque jour et revue de code de la réalisation finale."
     },
     {
         "title": "Algorithmique : Penser comme un Développeur",
-        "duration": "3-5 jours",
+        "duration": "3 à 5 jours",
         "level": "Débutant",
         "category": "java",
-        "public": "Développeurs souhaitant structurer leur pensée, reconversions professionnelles",
-        "prerequis": "Bases de Java SE Niveau 1 (ou équivalent dans un autre langage)",
-        "objectifs": "Analyser un problème. Concevoir des algorithmes. Appliquer les structures de données. Résoudre des problèmes logiques."
+        "public": "Personnes en reconversion, développeurs débutants souhaitant structurer leur raisonnement",
+        "prerequis": "Aucun prérequis technique. Le module peut précéder ou accompagner Java SE Niveau 1.",
+        "objectifs": "Analyser un problème et le découper. Concevoir des algorithmes en pseudo-code puis en code. Utiliser les structures de données de base. Évaluer simplement l'efficacité d'une solution.",
+        "programme": [
+            "J1 : analyse d'un problème, pseudo-code, séquences, conditions et boucles",
+            "J2 : tableaux, recherche et tris, introduction à la complexité",
+            "J3 : récursivité, listes, piles, files et dictionnaires",
+            "J4 et J5 (option) : problèmes de type entretien technique et défis en binôme"
+        ],
+        "realisations": "Chaque jour, une série de défis algorithmiques progressifs. Sur la version 5 jours : un mini-projet (moteur de recherche simple ou résolveur de puzzle).",
+        "evaluation": "Évaluation formative : défis corrigés et comparés en groupe, avec explication des choix de chacun."
     },
     {
         "title": "Git & GitHub : De la Console au Travail en Équipe",
         "duration": "5 jours",
         "level": "Débutant",
         "category": "devops",
-        "public": "Développeurs débutants ou intermédiaires, équipes souhaitant structurer leur collaboration, chefs de projets techniques",
-        "prerequis": "Connaître les bases de la programmation",
-        "objectifs": "Utiliser Git en ligne de commande. Gérer les branches et fusions. Collaborer efficacement avec GitHub. Appliquer les workflows Git dans des projets réels."
+        "public": "Développeurs débutants ou intermédiaires, équipes souhaitant structurer leur collaboration, chefs de projet techniques",
+        "prerequis": "Connaître les bases de la programmation.",
+        "objectifs": "Utiliser Git en ligne de commande. Gérer les branches, fusions et conflits. Collaborer avec GitHub (pull requests, revues de code, issues). Appliquer un workflow d'équipe sur un projet réel.",
+        "programme": [
+            "J1 : principes de Git, dépôt local, commits, historique",
+            "J2 : branches, fusions, résolution de conflits, rebase",
+            "J3 : GitHub : dépôts distants, pull requests, revues de code, issues",
+            "J4 : workflows d'équipe (GitHub Flow, conventions de commit), tags et versions",
+            "J5 : projet collaboratif de bout en bout et bonnes pratiques"
+        ],
+        "realisations": "Du J3 au J5 : un projet mené en équipe sur GitHub, avec branches, pull requests, revues croisées et gestion des conflits.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Java SE - Niveau 2 : Programmation Orientée Objet",
         "duration": "5 jours",
         "level": "Intermédiaire",
         "category": "java",
-        "public": "Développeurs ayant suivi Java SE Niveau 1, développeurs connaissant les bases de Java, développeurs venant de langages procéduraux",
-        "prerequis": "Bases de Java (syntaxe, types, structures de contrôle)",
-        "objectifs": "Concevoir des classes et objets. Appliquer l'encapsulation, héritage, polymorphisme. Utiliser les collections Java. Gérer les exceptions."
+        "public": "Développeurs ayant suivi Java SE Niveau 1, développeurs connaissant les bases de Java ou venant d'un langage procédural",
+        "prerequis": "Bases de Java (syntaxe, types, structures de contrôle).",
+        "objectifs": "Concevoir des classes et des objets. Appliquer l'encapsulation, l'héritage, le polymorphisme et les interfaces. Utiliser les collections Java. Gérer les exceptions. Écrire ses premiers tests unitaires avec JUnit 5.",
+        "programme": [
+            "J1 : classes, objets, constructeurs, encapsulation",
+            "J2 : héritage, polymorphisme, classes abstraites et interfaces",
+            "J3 : collections (List, Set, Map), génériques",
+            "J4 : exceptions et premiers tests unitaires avec JUnit 5",
+            "J5 : finalisation, tests et présentation de la réalisation"
+        ],
+        "realisations": "Du J2 au J5 : une application de gestion orientée objet (bibliothèque, stock ou réservations), couverte par des tests unitaires.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "UML : Modéliser avant de Coder",
-        "duration": "3-4 jours",
+        "duration": "3 à 4 jours",
         "level": "Intermédiaire",
         "category": "gestion",
-        "public": "Développeurs structurant leur conception, analystes et concepteurs d'applications, chefs de projets techniques, architectes logiciels débutants",
-        "prerequis": "Bases de programmation orientée objet",
-        "objectifs": "Créer des diagrammes UML. Modéliser des applications. Passer de la conception au code. Communiquer avec des diagrammes."
+        "public": "Développeurs structurant leur conception, analystes et concepteurs d'applications, chefs de projet techniques",
+        "prerequis": "Bases de la programmation orientée objet.",
+        "objectifs": "Lire et produire les principaux diagrammes UML. Modéliser une application à partir d'un besoin. Passer de la conception au code. Communiquer avec des diagrammes.",
+        "programme": [
+            "J1 : recueil du besoin, cas d'utilisation, diagramme de cas d'utilisation",
+            "J2 : diagramme de classes, du modèle au code",
+            "J3 : diagrammes de séquence et d'activité",
+            "J4 (option) : modélisation complète d'un projet et génération de squelette de code"
+        ],
+        "realisations": "Sur toute la durée : la modélisation complète d'une application à partir d'un cahier des charges, présentée en fin de module.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Bases de Données & SQL : De la Conception à l'Intégration",
         "duration": "5 jours",
         "level": "Débutant",
         "category": "java",
-        "public": "Développeurs Java manipulant des BDD, débutants en bases de données relationnelles, développeurs applications métier",
-        "prerequis": "Bases de Java SE Niveau 2",
-        "objectifs": "Concevoir une base de données relationnelle. Écrire des requêtes SQL. Gérer les migrations versionnées de schéma (Flyway/Liquibase). Intégrer PostgreSQL dans des applications Java. Utiliser JDBC."
+        "public": "Débutants en bases de données relationnelles, développeurs d'applications métier, développeurs Java manipulant des BDD",
+        "prerequis": "Bases de la programmation. Java SE Niveau 2 recommandé pour les jours 4 et 5 (intégration Java).",
+        "objectifs": "Concevoir une base de données relationnelle. Écrire des requêtes SQL. Gérer les migrations de schéma (Flyway ou Liquibase). Intégrer PostgreSQL dans une application Java avec JDBC.",
+        "programme": [
+            "J1 : modélisation (MCD, MLD), tables, clés et contraintes",
+            "J2 : requêtes SQL : sélection, filtres, tris, jointures",
+            "J3 : agrégations, sous-requêtes, index, transactions",
+            "J4 : migrations versionnées avec Flyway ou Liquibase, PostgreSQL",
+            "J5 : intégration dans une application Java avec JDBC"
+        ],
+        "realisations": "Du J1 au J5 : la base de données d'une application métier, de la conception jusqu'à son intégration dans un programme Java.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Java SE - Niveau 3 : Concepts Avancés",
         "duration": "7 jours",
         "level": "Avancé",
         "category": "java",
-        "public": "Développeurs Java intermédiaires, développeurs souhaitant monter en compétences, développeurs se préparant aux frameworks Java, candidats aux certifications Java",
-        "prerequis": "Java SE Niveaux 1 & 2 ou expérience équivalente",
-        "objectifs": "Maîtriser les Streams et lambdas. Exploiter records, pattern matching et sealed classes. Gérer la concurrence avec virtual threads. Manipuler les fichiers et flux. Utiliser Claude Code pour accélérer le refactoring."
+        "public": "Développeurs Java intermédiaires, développeurs se préparant aux frameworks Java ou aux certifications Java",
+        "prerequis": "Java SE Niveaux 1 et 2 ou expérience équivalente.",
+        "objectifs": "Maîtriser les lambdas et les Streams. Exploiter records, pattern matching et sealed classes. Gérer la concurrence avec les virtual threads. Manipuler fichiers et flux. Connaître les nouveautés de Java 21 à 25. Utiliser Claude Code pour accélérer le refactoring.",
+        "programme": [
+            "J1 : interfaces fonctionnelles, lambdas, références de méthodes",
+            "J2 : API Stream, collecteurs, Optional",
+            "J3 : records, pattern matching, sealed classes",
+            "J4 : fichiers, flux, NIO, sérialisation JSON",
+            "J5 : concurrence : threads, executors, virtual threads",
+            "J6 : nouveautés Java 21 à 25 et refactoring assisté par Claude Code",
+            "J7 : finalisation et présentation de la réalisation"
+        ],
+        "realisations": "Du J3 au J7 : la modernisation d'une application Java existante (passage aux Streams, records et virtual threads), mesurée avant et après.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-        "title": "Développement Web Front-End : HTML, CSS & JavaScript",
+        "title": "Développement Web Front-End : HTML, CSS, JavaScript & TypeScript",
         "duration": "10 jours",
         "level": "Débutant",
         "category": "web",
-        "public": "Développeurs back-end apprenant le front-end, débutants en développement web, reconversions professionnelles, graphistes/designers",
+        "public": "Débutants en développement web, personnes en reconversion, développeurs back-end apprenant le front-end, graphistes et designers",
         "prerequis": "Aucun prérequis technique. Logique de base.",
-        "objectifs": "Créer des pages HTML structurées. Styliser avec CSS. Programmer en JavaScript. Créer des interfaces interactives."
+        "objectifs": "Créer des pages HTML structurées et accessibles. Mettre en page en CSS responsive (Flexbox, Grid). Programmer en JavaScript moderne. Consommer une API. Passer à TypeScript pour préparer les frameworks.",
+        "programme": [
+            "J1 : HTML sémantique, formulaires, accessibilité",
+            "J2 : CSS : sélecteurs, boîte, typographie",
+            "J3 : mise en page responsive avec Flexbox et Grid",
+            "J4 : JavaScript : variables, fonctions, tableaux, objets",
+            "J5 : manipulation du DOM et événements",
+            "J6 : JavaScript asynchrone, fetch et consommation d'une API REST",
+            "J7 : modules, outillage (npm, Vite), bonnes pratiques",
+            "J8 : TypeScript : types, interfaces, génériques",
+            "J9 et J10 : finalisation, tests manuels et présentation de la réalisation"
+        ],
+        "realisations": "Du J3 au J10 : une application web responsive complète (catalogue, tableau de bord ou mini-réseau social) qui consomme une API, puis migrée en TypeScript.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Angular - Niveau 1 : Développer des Applications SPA",
         "duration": "5 jours",
         "level": "Intermédiaire",
         "category": "web",
-        "public": "Développeurs web souhaitant apprendre Angular, développeurs front-end se spécialisant, développeurs JavaScript montant en compétences, développeurs back-end évoluant vers le full-stack",
-        "prerequis": "Bases HTML, CSS, JavaScript. TypeScript recommandé.",
-        "objectifs": "Créer des composants autonomes (standalone). Utiliser la syntaxe de contrôle de flux moderne. Gérer le routing. Consommer des API REST. Déployer une application SPA."
+        "public": "Développeurs web souhaitant apprendre Angular, développeurs front-end se spécialisant, développeurs back-end évoluant vers le full-stack",
+        "prerequis": "Bases HTML, CSS et JavaScript. TypeScript recommandé (voir le module Développement Web Front-End).",
+        "objectifs": "Créer une application Angular moderne (version de référence : Angular 22) : composants standalone, control flow, signals et application sans zone.js. Gérer le routing. Consommer des API REST. Déployer une application SPA.",
+        "programme": [
+            "J1 : Angular CLI, structure d'un projet, composants standalone, templates et control flow",
+            "J2 : signals, communication entre composants, services et injection de dépendances",
+            "J3 : routing, navigation et lazy loading",
+            "J4 : consommation d'API REST avec HttpClient, gestion des erreurs",
+            "J5 : build, déploiement et présentation de la réalisation"
+        ],
+        "realisations": "Du J2 au J5 : une application SPA complète connectée à une API (gestion de tâches, annuaire ou catalogue), déployée en ligne.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Angular - Niveau 2 : Concepts Avancés et Programmation Réactive",
         "duration": "5 jours",
         "level": "Avancé",
         "category": "web",
-        "public": "Développeurs Angular souhaitant approfondir, développeurs évoluant vers architecte front-end, équipes adoptant Angular en production",
-        "prerequis": "Angular Niveau 1 ou expérience Angular équivalente",
-        "objectifs": "Maîtriser Observables et Signals pour la réactivité moderne. Optimiser les performances. Gérer l'état applicatif. Appliquer les patterns avancés."
+        "public": "Développeurs Angular souhaitant approfondir, développeurs évoluant vers l'architecture front-end, équipes utilisant Angular en production",
+        "prerequis": "Angular Niveau 1 ou expérience Angular équivalente.",
+        "objectifs": "Maîtriser la réactivité moderne : signals, Resource API et RxJS là où il reste pertinent. Construire des formulaires avec Signal Forms. Rendre une application accessible avec Angular Aria. Optimiser les performances et tester avec Vitest.",
+        "programme": [
+            "J1 : signals avancés (computed, effect, linkedSignal), RxJS et interopérabilité",
+            "J2 : Resource API et chargement de données",
+            "J3 : Signal Forms, validation, formulaires dynamiques",
+            "J4 : accessibilité avec Angular Aria, performances (defer, SSR, détection des changements)",
+            "J5 : tests avec Vitest et présentation de la réalisation"
+        ],
+        "realisations": "Du J2 au J5 : l'évolution d'une application existante vers une architecture signals, avec formulaires, accessibilité et tests.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-        "title": "Angular & NgRx - Niveau 3 : State Management Avancé",
-        "duration": "10 jours",
+        "title": "Angular - Niveau 3 : Gestion d'État avec NgRx SignalStore",
+        "duration": "5 jours",
         "level": "Expert",
         "category": "web",
-        "public": "Développeurs Angular, architectes front-end, équipes adoptant NgRx en production",
-        "prerequis": "Angular Niveaux 1 & 2 ou expérience solide Angular",
-        "objectifs": "Implémenter NgRx Store et patterns modernes. Gérer les effets, reducers et synchronisation d'état. Architecturer des applications complexes. Débugger avec Redux DevTools."
+        "public": "Développeurs Angular confirmés, architectes front-end, équipes gérant des applications complexes",
+        "prerequis": "Angular Niveaux 1 et 2 ou solide expérience d'Angular.",
+        "objectifs": "Choisir la bonne stratégie de gestion d'état. Construire des stores avec NgRx SignalStore. Gérer les effets et la synchronisation avec le serveur. Maintenir et faire évoluer un existant NgRx Store classique.",
+        "programme": [
+            "J1 : pourquoi un état global, panorama des solutions, introduction à SignalStore",
+            "J2 : SignalStore : state, computed, méthodes, entités",
+            "J3 : effets, appels API, synchronisation et gestion des erreurs",
+            "J4 : NgRx Store classique (actions, reducers, effects) et migration vers SignalStore",
+            "J5 : tests, débogage et présentation de la réalisation"
+        ],
+        "realisations": "Du J2 au J5 : la gestion d'état d'une application multi-écrans (panier, back-office ou tableau de bord), puis la migration d'un module NgRx classique.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Spring Framework : Les Fondamentaux",
         "duration": "10 jours",
         "level": "Intermédiaire",
         "category": "frameworks",
-        "public": "Développeurs Java souhaitant apprendre Spring, étudiants et alternants en informatique (Bac+3/4/5), développeurs se reconvertissant vers Java/Spring",
-        "prerequis": "Java SE Niveaux 1, 2 & 3. Bases SQL.",
-        "objectifs": "Maîtriser l'injection de dépendances. Créer des applications Spring Boot. Utiliser Spring Data JPA. Exploiter virtual threads pour la concurrence. Compiler en images natives avec GraalVM. Gérer les transactions."
+        "public": "Développeurs Java souhaitant apprendre Spring, étudiants et alternants en informatique, personnes en reconversion vers Java et Spring",
+        "prerequis": "Java SE Niveaux 1 et 2 (Niveau 3 recommandé). Bases SQL.",
+        "objectifs": "Maîtriser l'injection de dépendances. Créer des applications Spring Boot 4 (Spring Framework 7). Utiliser Spring Data JPA. Gérer les transactions. Découvrir les nouveautés : HTTP Service Clients, versioning d'API, null-safety JSpecify.",
+        "programme": [
+            "J1 : principes de Spring, conteneur IoC, injection de dépendances",
+            "J2 : Spring Boot 4 : démarrage, configuration, profils",
+            "J3 : couches d'une application, contrôleurs web",
+            "J4 : Spring Data JPA : entités, repositories, requêtes",
+            "J5 : relations entre entités, transactions",
+            "J6 : validation, gestion des erreurs, logs",
+            "J7 : HTTP Service Clients, appels entre services",
+            "J8 : versioning d'API, null-safety JSpecify, virtual threads",
+            "J9 et J10 : finalisation et présentation de la réalisation"
+        ],
+        "realisations": "Du J3 au J10 : une application métier complète avec Spring Boot 4 et PostgreSQL (réservations, gestion de stock ou suivi d'interventions).",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-        "title": "Maven & Tests : Qualité et Automatisation",
-        "duration": "10 jours",
+        "title": "Tests & Build : JUnit, Testcontainers, Maven et Gradle",
+        "duration": "5 jours",
         "level": "Intermédiaire",
         "category": "devops",
-        "public": "Développeurs Java/Spring souhaitant maîtriser les tests, équipes adoptant le TDD",
-        "prerequis": "Java SE & Spring Framework",
-        "objectifs": "Maîtriser Maven. Écrire des tests unitaires et tests d'intégration avec Testcontainers. Implémenter le TDD. Automatiser les tests."
+        "public": "Développeurs Java et Spring souhaitant fiabiliser leur code, équipes adoptant le TDD",
+        "prerequis": "Java SE et Spring Framework.",
+        "objectifs": "Structurer et automatiser un projet avec Maven ou Gradle. Écrire des tests unitaires et d'intégration (JUnit 5, Mockito, Testcontainers). Pratiquer le TDD. Mesurer la couverture et intégrer les tests à la CI.",
+        "programme": [
+            "J1 : Maven et Gradle : cycle de vie, dépendances, profils",
+            "J2 : JUnit 5 avancé, Mockito, tests paramétrés",
+            "J3 : tests d'intégration Spring et Testcontainers",
+            "J4 : TDD sur une fonctionnalité réelle",
+            "J5 : couverture de code, intégration en CI et présentation"
+        ],
+        "realisations": "Du J2 au J5 : la mise sous tests d'une application Spring existante, puis l'ajout d'une fonctionnalité en TDD.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-        "title": "API REST avec Spring & Sécurité JWT",
+        "title": "API REST avec Spring : Sécurité, OAuth 2 et JWT",
         "duration": "10 jours",
         "level": "Avancé",
         "category": "frameworks",
-        "public": "Développeurs back-end Spring créant des API REST, développeurs full-stack connectant Angular et Spring, architectes concevant des microservices",
-        "prerequis": "Spring Framework, bases SQL",
-        "objectifs": "Créer des API REST. Documenter avec Swagger/OpenAPI. Implémenter OAuth 2.1 et OIDC pour l'authentification moderne. Gérer l'autorisation avec Spring Security. Auditer la sécurité avec Claude Code."
+        "public": "Développeurs back-end Spring créant des API REST, développeurs full-stack connectant Angular et Spring",
+        "prerequis": "Spring Framework, bases SQL.",
+        "objectifs": "Concevoir et documenter des API REST (OpenAPI). Sécuriser avec Spring Security, OAuth 2.1, OIDC et JWT. Appliquer le Top 10 OWASP API. Auditer la sécurité avec l'aide de Claude Code.",
+        "programme": [
+            "J1 : principes REST, conception des ressources et des codes de retour",
+            "J2 : API REST avec Spring Boot, validation, gestion des erreurs",
+            "J3 : documentation OpenAPI, versioning, pagination",
+            "J4 : Spring Security : authentification, autorisation",
+            "J5 : JWT, tokens d'accès et de rafraîchissement",
+            "J6 : OAuth 2.1 et OIDC avec un fournisseur d'identité",
+            "J7 : Top 10 OWASP API, CORS, limitation de débit",
+            "J8 : audit de sécurité assisté par Claude Code et correction des failles",
+            "J9 et J10 : connexion à un front Angular, finalisation et présentation"
+        ],
+        "realisations": "Du J2 au J10 : une API sécurisée complète, connectée à un front Angular, puis auditée et corrigée.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
         "title": "Gestion de Projet Agile avec Scrum",
         "duration": "5 jours",
         "level": "Tous niveaux",
         "category": "gestion",
-        "public": "Développeurs, chefs de projets techniques évoluant vers Scrum Master, Product Owners, équipes de développement adoptant Scrum",
-        "prerequis": "Expérience en développement ou gestion de projet",
-        "objectifs": "Comprendre les valeurs Agile. Appliquer Scrum. Faciliter les cérémonies. Gérer un backlog."
+        "public": "Développeurs, chefs de projet techniques évoluant vers le rôle de Scrum Master, Product Owners, équipes adoptant Scrum",
+        "prerequis": "Aucun. Une première expérience de projet est un plus.",
+        "objectifs": "Comprendre les valeurs et principes agiles. Appliquer le cadre Scrum. Animer les cérémonies. Construire et prioriser un backlog. Suivre l'avancement d'une équipe.",
+        "programme": [
+            "J1 : valeurs agiles, cadre Scrum, rôles",
+            "J2 : product backlog, user stories, estimation",
+            "J3 : planification et animation d'un sprint",
+            "J4 : revue, rétrospective, indicateurs et outils (Jira, GitHub Projects)",
+            "J5 : simulation complète et présentation"
+        ],
+        "realisations": "Du J2 au J5 : la conduite en équipe de plusieurs mini-sprints sur un projet fictif, du backlog à la rétrospective.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-        "title": "Quality Code & DevOps : SonarQube, Jenkins et Docker",
+        "title": "Qualité du Code & DevOps : SonarQube, GitHub Actions et Docker",
         "duration": "10 jours",
         "level": "Avancé",
         "category": "devops",
-        "public": "Développeurs souhaitant améliorer la qualité de leur code, Tech leads responsables de la qualité logicielle, DevOps Engineers mettant en place des pipelines CI/CD",
-        "prerequis": "Java & Spring, Git, bases Linux",
-        "objectifs": "Analyser la qualité du code. Mettre en place CI/CD avec Jenkins, GitHub Actions ou GitLab CI. Containeriser avec Docker et Docker Compose. Automatiser les déploiements. Intégrer l'observability et les traces distribuées."
+        "public": "Développeurs souhaitant améliorer la qualité de leur code, tech leads, profils DevOps mettant en place des pipelines CI/CD",
+        "prerequis": "Java et Spring, Git, bases Linux.",
+        "objectifs": "Analyser la qualité du code avec SonarQube. Mettre en place une CI/CD avec GitHub Actions (GitLab CI et Jenkins en complément). Conteneuriser avec Docker et Docker Compose. Automatiser les déploiements. Observer une application avec OpenTelemetry.",
+        "programme": [
+            "J1 : qualité logicielle, dette technique, SonarQube",
+            "J2 : intégration de SonarQube et seuils de qualité",
+            "J3 : CI avec GitHub Actions : build, tests, analyse",
+            "J4 : GitLab CI et Jenkins : panorama et migration",
+            "J5 : Docker : images, conteneurs, bonnes pratiques",
+            "J6 : Docker Compose : application multi-conteneurs",
+            "J7 : CD : déploiement automatisé sur un serveur et derrière Nginx",
+            "J8 : observabilité : logs, métriques, traces avec OpenTelemetry",
+            "J9 et J10 : pipeline complet et présentation de la réalisation"
+        ],
+        "realisations": "Du J3 au J10 : la chaîne complète d'une application, de l'analyse de code jusqu'au déploiement automatisé et supervisé.",
+        "evaluation": "Évaluation formative continue : exercices corrigés, suivi des réalisations et restitution en fin de module."
     },
     {
-    "title": "Maîtriser l'IA Générative avec Claude",
-    "duration": "5 jours",
-    "level": "Tous niveaux",
-    "category": "ia",
-    "public": "Décideurs, chefs de projet, Product Owners, professionnels métier (RH, juridique, marketing, support), formateurs et consultants.",
-    "prerequis": "Aucun. Culture numérique générale.",
-    "objectifs": "Comprendre comment fonctionne l'IA générative (LLM, RAG, AI Agents) pour des prompts efficaces et économiques. Maîtriser Claude.ai et exploiter Projects, Artifacts, Memory. Utiliser les extensions Claude (PowerPoint, Excel, Chrome, Slack) et Claude Desktop pour travailler dans vos outils. Connecter Claude à Gmail, Drive, Calendar et utiliser Cowork pour automatiser le quotidien. Intégrer les enjeux d'éco-conception, de RGPD et d'AI Act pour une IA responsable. Parcours Utilisateur (J1-J3) : fondamentaux, Claude.ai et outils métier. Parcours Power User (J4-J5) : connecteurs, automatisation et IA responsable."
+        "title": "Maîtriser l'IA Générative avec Claude",
+        "duration": "5 jours",
+        "level": "Tous niveaux",
+        "category": "ia",
+        "public": "Décideurs, chefs de projet, Product Owners, professionnels métier (RH, juridique, marketing, support), formateurs et consultants",
+        "prerequis": "Aucun. Culture numérique générale.",
+        "objectifs": "Comprendre le fonctionnement de l'IA générative (LLM, RAG, agents) pour rédiger des prompts efficaces et économiques. Maîtriser Claude (Projects, artifacts, mémoire, skills). Travailler avec Claude dans ses outils : Claude for M365 (Excel, PowerPoint, Word, Outlook), Claude for Google Workspace, Claude in Chrome, Claude Tag dans Slack. Connecter Claude à Gmail, Drive et Calendar pour automatiser le quotidien. Intégrer l'éco-conception, le RGPD et l'AI Act pour une IA responsable.",
+        "programme": [
+            "J1 : fonctionnement des LLM, forces et limites, prompting efficace",
+            "J2 : Claude au quotidien : Projects, artifacts, mémoire, recherche",
+            "J3 : Claude dans les outils métier : M365, Google Workspace, Chrome, Slack",
+            "J4 : connecteurs, skills et automatisation de tâches récurrentes",
+            "J5 : IA responsable (RGPD, AI Act, éco-conception) et présentation des réalisations"
+        ],
+        "realisations": "Du J2 au J5 : chaque participant construit un assistant pour son propre métier (projet, documents de référence, skills et automatisations).",
+        "evaluation": "Évaluation formative : cas pratiques corrigés chaque jour et présentation de l'assistant réalisé."
     },
     {
         "title": "Claude Code : L'Agent Développeur en Pratique",
         "duration": "5 jours",
         "level": "Intermédiaire",
         "category": "ia",
-        "public": "Développeurs avec au moins 6 mois de pratique (intermédiaires à seniors), tech leads, ingénieurs DevOps. Toutes stacks (Java, Python, Node, .NET, Go, Rust...). Souhait commun : passer du codage manuel au codage agentique avec discipline.",
-        "prerequis": "Bases de développement et de Git. Maîtrise d'un IDE (VS Code, JetBrains, ou autre). Module 1 recommandé pour les non-initiés à l'écosystème Claude. Minimum 6 mois de pratique du développement requis. Session d'onboarding J0 disponible sur demande pour les profils en transition (installation env., Git, CLI).",
-        "objectifs": "Comprendre la boucle agent et le tool use (la mécanique qui rend Claude Code productif). Maîtriser Claude Code CLI et extension VS Code (installation, commandes slash, plan mode). Cadrer ses projets avec CLAUDE.md et exploiter l'Auto Memory pour gagner en cohérence. Pratiquer l'hygiène du contexte (/context, /compact, sub-agents) pour optimiser coûts et performance. Construire ses propres workflows (commandes custom, hooks, skills) pour automatiser le quotidien."
+        "public": "Développeurs avec au moins 6 mois de pratique, tech leads, ingénieurs DevOps. Toutes stacks (Java, Python, Node, .NET, Go...).",
+        "prerequis": "Bases de développement et de Git. Maîtrise d'un IDE (VS Code, JetBrains ou autre). Minimum 6 mois de pratique. Module « Maîtriser l'IA Générative avec Claude » recommandé. Session d'accueil J0 possible pour les profils en transition (installation, Git, ligne de commande).",
+        "objectifs": "Comprendre la boucle agent et le tool use. Utiliser Claude Code en ligne de commande, dans VS Code ou JetBrains, en application desktop et sur le web. Cadrer ses projets avec CLAUDE.md et l'auto memory. Maîtriser le contexte (/context, /compact, sous-agents). Construire ses workflows : commandes personnalisées, hooks, skills, plugins, agent teams et tâches planifiées.",
+        "programme": [
+            "J1 : boucle agent, installation, plan mode, premiers développements guidés",
+            "J2 : CLAUDE.md, auto memory, permissions et checkpoints",
+            "J3 : hygiène du contexte, sous-agents et agent teams",
+            "J4 : commandes personnalisées, hooks, skills, plugins et serveurs MCP",
+            "J5 : Claude Code sur le web et en desktop, tâches planifiées, présentation"
+        ],
+        "realisations": "Du J1 au J5 : le développement d'une application réelle en codage agentique, avec un environnement Claude Code personnalisé (CLAUDE.md, skills, hooks) réutilisable par l'équipe.",
+        "evaluation": "Évaluation formative : revue des sessions et du code produit, puis démonstration de l'environnement construit."
     },
     {
         "title": "Construire avec l'API Claude : Tool Use et MCP",
         "duration": "5 jours",
         "level": "Avancé",
         "category": "ia",
-        "public": "Développeurs back-end (Python, Node — Java en option), ingénieurs IA, Product Builders IA, architectes solutions souhaitant construire des produits IA. Tech leads pilotant des projets agentiques.",
-        "prerequis": "Solides bases de développement back-end. Expérience d'au moins une API REST. Modules 1 et 2 recommandés (ou maîtrise équivalente de l'écosystème Claude).",
-        "objectifs": "Maîtriser les SDK backend Claude (Python, Node — Java supporté partiellement, compatibilité SDK à vérifier) : appels API, structure messages, streaming, gestion des erreurs. Implémenter le tool use et les workflows d'agents IA (cycle complet, schéma JSON, retry loops, validation, patterns mono-agent et multi-step). Concevoir des agents fonctionnels (gestion du contexte, persistance, orchestration légère). Installer et sécuriser des serveurs MCP existants (Gmail, GitHub, filesystem, scopes et permissions). Créer son premier serveur MCP custom (Python ou TypeScript, tools, resources, déploiement local). Introduire les evals agents : métriques de base, assertions et premiers tests de régression pour préparer le Module 4."
+        "public": "Développeurs back-end (Python, TypeScript, Java), ingénieurs IA, Product Builders, architectes et tech leads pilotant des projets agentiques",
+        "prerequis": "Solides bases de développement back-end. Expérience d'au moins une API REST. Modules précédents recommandés ou maîtrise équivalente de l'écosystème Claude.",
+        "objectifs": "Maîtriser les SDK officiels Claude (Python, TypeScript, Java, et aussi C#, Go, PHP, Ruby) : messages, streaming, structured outputs, prompt caching, gestion des erreurs. Implémenter le tool use et des workflows d'agents. Utiliser les Agent Skills et l'Agent SDK. Installer, sécuriser et créer des serveurs MCP. Poser les bases des evals.",
+        "programme": [
+            "J1 : SDK officiels, structure des messages, streaming, structured outputs",
+            "J2 : prompt caching, maîtrise des coûts, tool use et validation des schémas",
+            "J3 : workflows d'agents, Agent SDK, Agent Skills",
+            "J4 : serveurs MCP : installation, scopes, permissions, premier serveur MCP personnalisé",
+            "J5 : premières evals, tests de régression et présentation"
+        ],
+        "realisations": "Du J2 au J5 : un agent métier complet, outillé par un serveur MCP personnalisé et couvert par une première série d'evals.",
+        "evaluation": "Évaluation formative : revue de code, résultats des evals et démonstration de l'agent réalisé."
     },
     {
         "title": "Architecturer et Industrialiser des Systèmes IA avec Claude",
         "duration": "5 jours",
         "level": "Expert",
         "category": "ia",
-        "public": "Architectes solutions, Tech Leads IA, ingénieurs IA seniors, équipes plateforme pilotant des projets IA en production.",
-        "prerequis": "Modules 1, 2 et 3 complets (ou maîtrise équivalente). Expérience de production avec API LLM, Docker, et CI/CD.",
-        "objectifs": "Architecturer des systèmes multi-agents (Agent Teams, sub-agents, patterns hub-and-spoke, orchestration cloud). Sécuriser les applications IA en production (prompt injection, guardrails, sandboxing, RBAC/LLMAC, secrets). Concevoir et déployer des serveurs MCP avancés (Docker, transport SSE/HTTP, MCP Toolkit, app MCP complète). Évaluer et observer ses agents (graders, evals, métriques, monitoring continu) et industrialiser via CI/CD. Maîtriser l'IA locale et la conformité (Ollama comme référence multi-modèles complémentaire, AI Act, RGPD) pour des déploiements souverains et une stratégie modèles diversifiée."
+        "public": "Architectes solutions, tech leads IA, ingénieurs IA seniors, équipes plateforme pilotant des projets IA en production",
+        "prerequis": "Les trois modules Claude précédents ou maîtrise équivalente. Expérience de production avec une API LLM, Docker et la CI/CD.",
+        "objectifs": "Architecturer des systèmes multi-agents (sous-agents, agent teams, orchestration). Sécuriser les applications IA (prompt injection, guardrails, sandboxing, contrôle d'accès, secrets). Déployer des serveurs MCP avancés (Docker, transport Streamable HTTP). Évaluer et observer ses agents, et industrialiser via la CI/CD. Mettre en place une IA locale (Ollama) et une stratégie de modèles conforme au RGPD et à l'AI Act.",
+        "programme": [
+            "J1 : patterns d'architecture multi-agents et orchestration",
+            "J2 : sécurité des applications IA : menaces, guardrails, sandboxing, contrôle d'accès",
+            "J3 : serveurs MCP en production : Docker, Streamable HTTP, authentification",
+            "J4 : evals, observabilité, intégration en CI/CD",
+            "J5 : IA locale avec Ollama, souveraineté, conformité et présentation"
+        ],
+        "realisations": "Du J1 au J5 : l'architecture et le déploiement d'un système multi-agents sécurisé, supervisé et évalué en continu.",
+        "evaluation": "Évaluation formative : revue d'architecture, résultats des evals et soutenance du système réalisé."
     }
 ]
