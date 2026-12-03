@@ -60,7 +60,7 @@ function renderFormations(filteredFormations) {
                 <p>${formation.evaluation}</p>
             </div>` : ''}
 
-            <p class="formation-tarif">💶 Tarif sur devis, selon le nombre de participants</p>
+            <p class="formation-tarif">💶 Tarif sur devis, selon le(s) module(s) et le nombre de participants</p>
         `;
         grid.appendChild(card);
     });
