@@ -5,7 +5,16 @@ fetch('formations.json')
     .then(response => response.json())
     .then(data => {
         formations = data;
-        renderFormations(formations);
+        // Filtre initial depuis l'URL : ?domaine=ia (ou #ia)
+        const params = new URLSearchParams(window.location.search);
+        const initial = params.get('domaine') || window.location.hash.replace('#', '');
+        const btn = initial ? document.querySelector(`.filter-btn[onclick="filterFormations('${initial}')"]`) : null;
+        if (btn) {
+            selectFilter(initial, btn);
+            document.getElementById('formationsGrid').scrollIntoView({ behavior: 'smooth' });
+        } else {
+            renderFormations(formations);
+        }
     })
     .catch(error => {
         console.error('Erreur de chargement des formations:', error);
@@ -47,11 +56,15 @@ function renderFormations(filteredFormations) {
 }
 
 function filterFormations(category) {
+    selectFilter(category, event.target);
+}
+
+function selectFilter(category, button) {
     // Update active button
     document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.remove('active');
     });
-    event.target.classList.add('active');
+    button.classList.add('active');
 
     // Filter formations
     const filtered = category === 'all'
