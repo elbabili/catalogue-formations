@@ -59,12 +59,12 @@
         "category": "java",
         "public": "Développeurs ayant suivi Java SE Niveau 1, développeurs connaissant les bases de Java ou venant d'un langage procédural",
         "prerequis": "Bases de Java (syntaxe, types, structures de contrôle).",
-        "objectifs": "Concevoir des classes et des objets. Appliquer l'encapsulation, l'héritage, le polymorphisme et les interfaces. Utiliser les collections Java. Gérer les exceptions. Écrire ses premiers tests unitaires avec JUnit 5.",
+        "objectifs": "Concevoir des classes et des objets. Appliquer l'encapsulation, l'héritage, le polymorphisme et les interfaces. Utiliser les collections Java. Gérer les exceptions. Écrire ses premiers tests unitaires avec JUnit 6.",
         "programme": [
             "J1 : classes, objets, constructeurs, encapsulation",
             "J2 : héritage, polymorphisme, classes abstraites et interfaces",
             "J3 : collections (List, Set, Map), génériques",
-            "J4 : exceptions et premiers tests unitaires avec JUnit 5",
+            "J4 : exceptions et premiers tests unitaires avec JUnit 6",
             "J5 : finalisation, tests et présentation de la réalisation"
         ],
         "realisations": "Du J2 au J5 : une application de gestion orientée objet (bibliothèque, stock ou réservations), couverte par des tests unitaires.",
@@ -230,10 +230,10 @@
         "category": "devops",
         "public": "Développeurs Java et Spring souhaitant fiabiliser leur code, équipes adoptant le TDD",
         "prerequis": "Java SE et Spring Framework.",
-        "objectifs": "Structurer et automatiser un projet avec Maven ou Gradle. Écrire des tests unitaires et d'intégration (JUnit 5, Mockito, Testcontainers). Pratiquer le TDD. Mesurer la couverture et intégrer les tests à la CI.",
+        "objectifs": "Structurer et automatiser un projet avec Maven ou Gradle. Écrire des tests unitaires et d'intégration (JUnit 6, Mockito, Testcontainers). Pratiquer le TDD. Mesurer la couverture et intégrer les tests à la CI.",
         "programme": [
             "J1 : Maven et Gradle : cycle de vie, dépendances, profils",
-            "J2 : JUnit 5 avancé, Mockito, tests paramétrés",
+            "J2 : JUnit 6 avancé, Mockito, tests paramétrés",
             "J3 : tests d'intégration Spring et Testcontainers",
             "J4 : TDD sur une fonctionnalité réelle",
             "J5 : couverture de code, intégration en CI et présentation"
@@ -247,7 +247,7 @@
         "level": "Avancé",
         "category": "frameworks",
         "public": "Développeurs back-end Spring créant des API REST, développeurs full-stack connectant Angular et Spring",
-        "prerequis": "Spring Framework, bases SQL.",
+        "prerequis": "Spring Framework, bases SQL. Notions d'Angular recommandées pour les jours 9 et 10.",
         "objectifs": "Concevoir et documenter des API REST (OpenAPI). Sécuriser avec Spring Security, OAuth 2.1, OIDC et JWT. Appliquer le Top 10 OWASP API. Auditer la sécurité avec l'aide de Claude Code.",
         "programme": [
             "J1 : principes REST, conception des ressources et des codes de retour",
@@ -310,9 +310,9 @@
         "category": "ia",
         "public": "Décideurs, chefs de projet, Product Owners, professionnels métier (RH, juridique, marketing, support), formateurs et consultants",
         "prerequis": "Aucun. Culture numérique générale.",
-        "objectifs": "Comprendre le fonctionnement de l'IA générative (LLM, RAG, agents) pour rédiger des prompts efficaces et économiques. Maîtriser Claude (Projects, artifacts, mémoire, skills). Travailler avec Claude dans ses outils : Claude for M365 (Excel, PowerPoint, Word, Outlook), Claude for Google Workspace, Claude in Chrome, Claude Tag dans Slack. Connecter Claude à Gmail, Drive et Calendar pour automatiser le quotidien. Intégrer l'éco-conception, le RGPD et l'AI Act pour une IA responsable.",
+        "objectifs": "Comprendre le fonctionnement de l'IA générative (LLM, RAG, agents) pour rédiger des prompts efficaces et économiques. Savoir ce qu'il faut faire et ne pas faire avec l'IA, lui donner le bon contexte et vérifier ce qu'elle produit. Maîtriser Claude (Projects, artifacts, mémoire, skills). Travailler avec Claude dans ses outils : Claude for M365 (Excel, PowerPoint, Word, Outlook), Claude for Google Workspace, Claude in Chrome, Claude Tag dans Slack. Connecter Claude à Gmail, Drive et Calendar pour automatiser le quotidien. Intégrer l'éco-conception, le RGPD et l'AI Act pour une IA responsable.",
         "programme": [
-            "J1 : fonctionnement des LLM, forces et limites, prompting efficace",
+            "J1 : fonctionnement des LLM, forces et limites, bons usages, prompting efficace et vérification des résultats",
             "J2 : Claude au quotidien : Projects, artifacts, mémoire, recherche",
             "J3 : Claude dans les outils métier : M365, Google Workspace, Chrome, Slack",
             "J4 : connecteurs, skills et automatisation de tâches récurrentes",
@@ -328,16 +328,16 @@
         "category": "ia",
         "public": "Développeurs avec au moins 6 mois de pratique, tech leads, ingénieurs DevOps. Toutes stacks (Java, Python, Node, .NET, Go...).",
         "prerequis": "Bases de développement et de Git. Maîtrise d'un IDE (VS Code, JetBrains ou autre). Minimum 6 mois de pratique. Module « Maîtriser l'IA Générative avec Claude » recommandé. Session d'accueil J0 possible pour les profils en transition (installation, Git, ligne de commande).",
-        "objectifs": "Comprendre la boucle agent et le tool use. Utiliser Claude Code en ligne de commande, dans VS Code ou JetBrains, en application desktop et sur le web. Cadrer ses projets avec CLAUDE.md et l'auto memory. Maîtriser le contexte (/context, /compact, sous-agents). Construire ses workflows : commandes personnalisées, hooks, skills, plugins, agent teams et tâches planifiées.",
+        "objectifs": "Comprendre la boucle agent et le tool use. Utiliser Claude Code en ligne de commande, dans VS Code ou JetBrains, en application desktop et sur le web. Développer à partir de spécifications précises. Pratiquer l'ingénierie de contexte (CLAUDE.md, AGENTS.md, auto memory, /context, /compact). Orchestrer agents, sous-agents et agent teams. Connecter ses outils avec MCP. Automatiser ses workflows : skills et commandes personnalisées, hooks, plugins, CI, agents en tâche de fond et tâches planifiées. Vérifier le code produit par les tests et la revue de code assistée par IA. Sécuriser ses agents (permissions, injection de prompt) et garder la main sur les choix et la qualité.",
         "programme": [
-            "J1 : boucle agent, installation, plan mode, premiers développements guidés",
-            "J2 : CLAUDE.md, auto memory, permissions et checkpoints",
-            "J3 : hygiène du contexte, sous-agents et agent teams",
-            "J4 : commandes personnalisées, hooks, skills, plugins et serveurs MCP",
-            "J5 : Claude Code sur le web et en desktop, tâches planifiées, présentation"
+            "J1 : boucle agent, prise en main (terminal, IDE, desktop, web), plan mode, développement piloté par les spécifications",
+            "J2 : ingénierie de contexte (CLAUDE.md, AGENTS.md, auto memory, /context, /compact), permissions et checkpoints",
+            "J3 : orchestration des sous-agents et agent teams, tests et revue de code assistée par IA",
+            "J4 : skills et commandes personnalisées, hooks, plugins, serveurs MCP, sécurité des agents (injection de prompt)",
+            "J5 : automatisation (CI, agents en tâche de fond, tâches planifiées), finalisation et présentation"
         ],
-        "realisations": "Du J1 au J5 : le développement d'une application réelle en codage agentique, avec un environnement Claude Code personnalisé (CLAUDE.md, skills, hooks) réutilisable par l'équipe.",
-        "evaluation": "Évaluation formative : revue des sessions et du code produit, puis démonstration de l'environnement construit."
+        "realisations": "Du J1 au J5 : le développement d'une application réelle en codage agentique, à partir de spécifications rédigées par les participants, avec un environnement Claude Code personnalisé (CLAUDE.md, skills, hooks) réutilisable par l'équipe.",
+        "evaluation": "Évaluation formative : revue des spécifications, des tests et du code produit, puis démonstration de l'environnement construit."
     },
     {
         "title": "Construire avec l'API Claude : Tool Use et MCP",
@@ -346,15 +346,15 @@
         "category": "ia",
         "public": "Développeurs back-end (Python, TypeScript, Java), ingénieurs IA, Product Builders, architectes et tech leads pilotant des projets agentiques",
         "prerequis": "Solides bases de développement back-end. Expérience d'au moins une API REST. Modules précédents recommandés ou maîtrise équivalente de l'écosystème Claude.",
-        "objectifs": "Maîtriser les SDK officiels Claude (Python, TypeScript, Java, et aussi C#, Go, PHP, Ruby) : messages, streaming, structured outputs, prompt caching, gestion des erreurs. Implémenter le tool use et des workflows d'agents. Utiliser les Agent Skills et l'Agent SDK. Installer, sécuriser et créer des serveurs MCP. Poser les bases des evals.",
+        "objectifs": "Maîtriser les SDK officiels Claude (Python, TypeScript, Java, et aussi C#, Go, PHP, Ruby) : messages, streaming, structured outputs, prompt caching, gestion des erreurs. Implémenter le tool use et des workflows d'agents. Utiliser les Agent Skills et l'Agent SDK. Relier un agent à ses propres documents avec le RAG. Installer, sécuriser et créer des serveurs MCP. Protéger ses agents (permissions, injection de prompt). Tester et évaluer les résultats de l'IA avec de premières evals.",
         "programme": [
             "J1 : SDK officiels, structure des messages, streaming, structured outputs",
             "J2 : prompt caching, maîtrise des coûts, tool use et validation des schémas",
-            "J3 : workflows d'agents, Agent SDK, Agent Skills",
-            "J4 : serveurs MCP : installation, scopes, permissions, premier serveur MCP personnalisé",
+            "J3 : workflows d'agents, Agent SDK, Agent Skills, RAG",
+            "J4 : serveurs MCP : installation, scopes, premier serveur personnalisé, sécurité des agents (permissions, injection de prompt)",
             "J5 : premières evals, tests de régression et présentation"
         ],
-        "realisations": "Du J2 au J5 : un agent métier complet, outillé par un serveur MCP personnalisé et couvert par une première série d'evals.",
+        "realisations": "Du J2 au J5 : un agent métier complet, relié à une base documentaire (RAG), outillé par un serveur MCP personnalisé et couvert par une première série d'evals.",
         "evaluation": "Évaluation formative : revue de code, résultats des evals et démonstration de l'agent réalisé."
     },
     {
@@ -364,13 +364,13 @@
         "category": "ia",
         "public": "Architectes solutions, tech leads IA, ingénieurs IA seniors, équipes plateforme pilotant des projets IA en production",
         "prerequis": "Les trois modules Claude précédents ou maîtrise équivalente. Expérience de production avec une API LLM, Docker et la CI/CD.",
-        "objectifs": "Architecturer des systèmes multi-agents (sous-agents, agent teams, orchestration). Sécuriser les applications IA (prompt injection, guardrails, sandboxing, contrôle d'accès, secrets). Déployer des serveurs MCP avancés (Docker, transport Streamable HTTP). Évaluer et observer ses agents, et industrialiser via la CI/CD. Mettre en place une IA locale (Ollama) et une stratégie de modèles conforme au RGPD et à l'AI Act.",
+        "objectifs": "Architecturer des systèmes multi-agents (sous-agents, agent teams, orchestration). Sécuriser les applications IA (injection de prompt, guardrails, sandboxing, contrôle d'accès, secrets). Déployer des serveurs MCP avancés (Docker, transport Streamable HTTP). Évaluer et observer ses agents, et industrialiser via la CI/CD. Mettre en place une IA open source et locale (Ollama) et une stratégie de modèles conforme au RGPD et à l'AI Act.",
         "programme": [
             "J1 : patterns d'architecture multi-agents et orchestration",
             "J2 : sécurité des applications IA : menaces, guardrails, sandboxing, contrôle d'accès",
             "J3 : serveurs MCP en production : Docker, Streamable HTTP, authentification",
             "J4 : evals, observabilité, intégration en CI/CD",
-            "J5 : IA locale avec Ollama, souveraineté, conformité et présentation"
+            "J5 : IA open source et locale avec Ollama, souveraineté, conformité et présentation"
         ],
         "realisations": "Du J1 au J5 : l'architecture et le déploiement d'un système multi-agents sécurisé, supervisé et évalué en continu.",
         "evaluation": "Évaluation formative : revue d'architecture, résultats des evals et soutenance du système réalisé."
