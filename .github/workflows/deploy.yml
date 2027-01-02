@@ -1,0 +1,40 @@
+name: Déploiement I.A.K Formations (OVH)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # bouton "Run workflow" pour relancer à la main
+
+concurrency:
+  group: deploy-ovh
+  cancel-in-progress: false # jamais deux déploiements en même temps
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vérifier la configuration
+        env:
+          FTP_SERVER: ${{ vars.FTP_SERVER }}
+        run: |
+          if [ -z "$FTP_SERVER" ]; then
+            echo "::error::La variable FTP_SERVER est absente du dépôt"; exit 1
+          fi
+
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Envoyer sur OVH par FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ vars.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp
+          server-dir: /www/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            .claude/**
+            README.md
