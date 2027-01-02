@@ -17,7 +17,7 @@ Site web présentant mon catalogue de formations professionnelles en développem
 - IA
 
 ## 🌐 Voir le site
-[https://elbabili.github.io/catalogue-formations/](https://elbabili.github.io/catalogue-formations/)
+[https://iak-formations.fr/](https://iak-formations.fr/)
 
 ## 👨‍🏫 Formateur
 Mohamed EL BABILI - Expert JSA (Java, Spring, Angular)
